@@ -1,0 +1,16 @@
+{
+  "id_formulario": 21,
+  "id_usuario": 7,
+  "nombre_formulario": "Mi Formulario Personalizado",
+  "respuestas": {
+    "1773144898260": [
+      "Sí 👍"
+    ],
+    "1773144892588": "hola",
+    "1773144901627": "cadera",
+    "1773144902603": "indice",
+    "1773144903412": 3
+  },
+  "fecha_respuesta": "2026-03-11T11:05:54.533769+00:00",
+  "ip_usuario": "127.0.0.1"
+}

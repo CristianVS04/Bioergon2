@@ -1,0 +1,40 @@
+{
+  "id": 20,
+  "nombre": "Test StatsFormulario Oscuro Test",
+  "descripcion": "",
+  "theme": "default",
+  "preguntas": [
+    {
+      "id": 1772799946324,
+      "tipo": "checkbox",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 0,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772799946964,
+      "tipo": "dropdown",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 1,
+      "dependsOn": null,
+      "dependsValue": null
+    }
+  ],
+  "creado": "2026-02-27T12:56:21.091321+00:00",
+  "modificado": "2026-03-06T12:29:55.371374+00:00"
+}

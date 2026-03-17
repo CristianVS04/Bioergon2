@@ -1,0 +1,76 @@
+{
+  "id": 31,
+  "nombre": "hola",
+  "descripcion": "",
+  "theme": "dark",
+  "preguntas": [
+    {
+      "id": 1772796566894,
+      "tipo": "multiple-choice",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 0,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772796567719,
+      "tipo": "dropdown",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 1,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772796571603,
+      "tipo": "muscle-map",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 2,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772796572133,
+      "tipo": "hand-map",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 3,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772796572181,
+      "tipo": "hand-map",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 4,
+      "dependsOn": null,
+      "dependsValue": null
+    }
+  ],
+  "creado": "2026-03-04T19:09:59.863389+00:00",
+  "modificado": "2026-03-06T11:29:33.845903+00:00"
+}

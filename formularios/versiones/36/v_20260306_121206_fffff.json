@@ -1,0 +1,49 @@
+{
+  "id": 36,
+  "nombre": "fffff",
+  "descripcion": "",
+  "theme": "default",
+  "preguntas": [
+    {
+      "id": 1772799005377,
+      "tipo": "dropdown",
+      "tipo_id": null,
+      "texto": "ssss",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 0,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772799009325,
+      "tipo": "hand-map",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 1,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1772799010068,
+      "tipo": "muscle-map",
+      "tipo_id": null,
+      "texto": "aaaaa",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 2,
+      "dependsOn": null,
+      "dependsValue": null
+    }
+  ],
+  "creado": "2026-03-06T12:09:59.994048+00:00",
+  "modificado": "2026-03-06T12:12:06.655142+00:00"
+}

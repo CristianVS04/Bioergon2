@@ -1,0 +1,16 @@
+{
+  "id_formulario": 21,
+  "id_usuario": 7,
+  "nombre_formulario": "Mi Formulario Personalizado",
+  "respuestas": {
+    "1773144892588": "Van dos y se cae el del medio",
+    "1773144898260": [
+      "Sí 👍"
+    ],
+    "1773144901627": "mano",
+    "1773144902603": "corazon",
+    "1773144903412": 5
+  },
+  "fecha_respuesta": "2026-03-10T12:19:59.326957+00:00",
+  "ip_usuario": "127.0.0.1"
+}

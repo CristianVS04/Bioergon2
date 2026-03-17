@@ -1,0 +1,13 @@
+{
+  "id_formulario": 20,
+  "id_usuario": 7,
+  "nombre_formulario": "Test StatsFormulario Oscuro Test",
+  "respuestas": {
+    "1772799946324": [
+      "Opción 1"
+    ],
+    "1772799946964": "Opción 1"
+  },
+  "fecha_respuesta": "2026-03-06T13:55:30.823958+00:00",
+  "ip_usuario": "127.0.0.1"
+}

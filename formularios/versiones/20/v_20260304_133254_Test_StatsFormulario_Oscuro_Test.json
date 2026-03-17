@@ -1,0 +1,119 @@
+{
+  "id": 20,
+  "nombre": "Test StatsFormulario Oscuro Test",
+  "descripcion": "",
+  "theme": "purple",
+  "preguntas": [
+    {
+      "id": 1772455814124,
+      "tipo": "short-text",
+      "tipo_id": null,
+      "texto": "dime algo",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 0
+    },
+    {
+      "id": 1772455814491,
+      "tipo": "long-text",
+      "tipo_id": null,
+      "texto": "klk",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 1
+    },
+    {
+      "id": 1772455814907,
+      "tipo": "multiple-choice",
+      "tipo_id": null,
+      "texto": "hola",
+      "requerida": false,
+      "opciones": [
+        "bien",
+        "mal"
+      ],
+      "imagen": null,
+      "orden": 2
+    },
+    {
+      "id": 1772455815275,
+      "tipo": "checkbox",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 3
+    },
+    {
+      "id": 1772455815747,
+      "tipo": "dropdown",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [
+        "Opción 1",
+        "Opción 2"
+      ],
+      "imagen": null,
+      "orden": 4
+    },
+    {
+      "id": 1772455816212,
+      "tipo": "rating",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 5
+    },
+    {
+      "id": 1772455816699,
+      "tipo": "date",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 6
+    },
+    {
+      "id": 1772455817164,
+      "tipo": "muscle-map",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 7
+    },
+    {
+      "id": 1772455817459,
+      "tipo": "hand-map",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 8
+    },
+    {
+      "id": 1772460914212,
+      "tipo": "short-text",
+      "tipo_id": null,
+      "texto": "",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 9
+    }
+  ],
+  "creado": "2026-02-27T12:56:21.091321+00:00",
+  "modificado": "2026-03-04T12:45:24.964617+00:00"
+}

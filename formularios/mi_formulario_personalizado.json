@@ -1,0 +1,73 @@
+{
+  "id": 21,
+  "nombre": "Mi Formulario Personalizado",
+  "descripcion": "",
+  "theme": "ocean",
+  "preguntas": [
+    {
+      "id": 1773144892588,
+      "tipo": "short-text",
+      "tipo_id": null,
+      "texto": "Cuéntate un chiste",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 0,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1773144898260,
+      "tipo": "checkbox",
+      "tipo_id": null,
+      "texto": "Te parece guapo el pibe?",
+      "requerida": true,
+      "opciones": [
+        "Sí 👍",
+        "Nope 💩"
+      ],
+      "imagen": "/static/uploads/form_images/20260310_131539_2350895.jpg",
+      "orden": 1,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1773144901627,
+      "tipo": "muscle-map",
+      "tipo_id": null,
+      "texto": "Qué parte de tu cuerpo te gusta más?",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 2,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1773144902603,
+      "tipo": "hand-map",
+      "tipo_id": null,
+      "texto": "Cuál es tu deo favorito",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 3,
+      "dependsOn": null,
+      "dependsValue": null
+    },
+    {
+      "id": 1773144903412,
+      "tipo": "rating",
+      "tipo_id": null,
+      "texto": "Te ha gustado este formulario?",
+      "requerida": false,
+      "opciones": [],
+      "imagen": null,
+      "orden": 4,
+      "dependsOn": null,
+      "dependsValue": null
+    }
+  ],
+  "creado": "2026-03-10T12:08:46.022060+00:00",
+  "modificado": "2026-03-10T12:39:11.561758+00:00"
+}
