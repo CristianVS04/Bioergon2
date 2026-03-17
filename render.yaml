@@ -4,7 +4,7 @@ services:
     env: python
     buildCommand: |
       pip install -r requirements.txt
-      cd form_builder && npm install && npm run build
+      cd form_builder && npm install --legacy-peer-deps && npm run build
       cd ..
     plan: free
     startCommand: gunicorn app:app --bind 0.0.0.0:$PORT
